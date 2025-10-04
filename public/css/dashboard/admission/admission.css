@@ -1,0 +1,38 @@
+/* ==== Plain CSS (no @apply) ==== */
+.form-input{
+  width:100%;
+  padding:0.5rem 1rem;
+  border:1px solid #e5e7eb; /* gray-200 */
+  border-radius:0.5rem;     /* rounded-lg */
+  outline:none;
+  transition:border-color .2s, box-shadow .2s;
+  background-color:#fff;
+}
+.form-input:focus{
+  border-color:#3b82f6; /* blue-500 */
+  box-shadow:0 0 0 3px rgba(59,130,246,.35); /* focus ring */
+}
+.dropdown{
+  position:absolute; left:0; right:0; margin-top:.25rem;
+  background:#fff; border:1px solid #e5e7eb; border-radius:.5rem;
+  box-shadow:0 10px 15px -3px rgba(0,0,0,.1), 0 4px 6px -4px rgba(0,0,0,.1);
+  z-index:10; max-height:10rem; overflow-y:auto;
+}
+.dropdown li{
+  padding:.5rem 1rem; cursor:pointer;
+}
+.dropdown li:hover{ background:#dbeafe; } /* blue-100 */
+
+.salary-dropdown{
+  position:absolute; left:0; right:0; margin-top:.25rem;
+  background:#fff; border:1px solid #e5e7eb; border-radius:.5rem;
+  box-shadow:0 10px 15px -3px rgba(0,0,0,.1), 0 4px 6px -4px rgba(0,0,0,.1);
+  z-index:20; padding:.25rem .5rem; max-height:12rem; overflow-y:auto;
+}
+.salary-options li{
+  padding:.5rem .75rem; cursor:pointer;
+}
+.salary-options li:hover{ background:#dbeafe; }
+
+/* Helper if Tailwind's .hidden isn't available */
+.hidden{ display:none !important; }

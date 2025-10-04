@@ -1,0 +1,85 @@
+/* ===========================
+   Teacher Form Styling
+   File: teacher.css
+   =========================== */
+
+/* Form Container */
+.teacher-form {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin: auto;
+}
+
+/* Section Titles */
+.teacher-form h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #1e3a8a; /* Tailwind blue-900 */
+}
+
+/* Input Fields */
+.teacher-form .form-input,
+.teacher-form .form-select,
+.teacher-form textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db; /* Tailwind gray-300 */
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+    background: #f9fafb; /* Tailwind gray-50 */
+}
+
+.teacher-form .form-input:focus,
+.teacher-form .form-select:focus,
+.teacher-form textarea:focus {
+    border-color: #2563eb; /* Tailwind blue-600 */
+    background: #ffffff;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* Labels */
+.teacher-form label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: #374151; /* Tailwind gray-700 */
+}
+
+/* Submit Button */
+.teacher-form button[type="submit"] {
+    background: #2563eb; /* Tailwind blue-600 */
+    color: #ffffff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.teacher-form button[type="submit"]:hover {
+    background: #1e40af; /* Tailwind blue-800 */
+}
+
+/* Checkbox + Label */
+.teacher-form .form-checkbox {
+    display: flex;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.teacher-form .form-checkbox input {
+    margin-right: 0.5rem;
+}
+
+/* Error Message */
+.teacher-form .error {
+    color: #dc2626; /* Tailwind red-600 */
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
